@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This exercice includes Well-structured content using lists, tables, and media.
+A complete HTML5 form including a variety of input fields.
+Correct use of form attributes such as placeholder, required, autocomplete, and readonly.
+HTML5 validation features implemented correctly across all relevant fields.
+A clear, accessible layout using semantic tags.">
+    <title>enhanced-form</title>
+</head>
+<body>
+    <section id="lists">
+        <div class="order-lists">
+            <h2>My favorites fruits</h2>
+            <ol>
+                <li>Banana</li>
+                <li>Orange</li>
+                <li>Mango</li>
+            </ol>
+        </div>
+        <div class="unorder-lists">
+            <h2>My favorites styles of songs</h2>
+            <ul>
+                <li>Gospel</li>
+                <li>Slam</li>
+                <li>Phonk</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="tables">
+        <table>
+            <thead>
+                <tr>
+                    <th>firstname</th>
+                    <th>lastname</th>
+                    <th>age</th>
+                    <th>gender</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">aaa</td>
+                    <td>bbb</td>
+                    <td>ccc</td>
+                </tr>
+                <tr>
+                    <td>ddd</td>
+                    <td>eee</td>
+                    <td>fff</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Fullname</td>
+                    <td>??</td>
+                    <td>?</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <section id="media">
+        <h2> A litle video</h2>
+           <video  controls width="250px" height="200px" controls>
+               <source src="./mov_bbb.ogv" type="video/ogv">
+           </video>
+
+           <audio src=""></audio>
+    </section>
+
+    <section id="form">
+        <form action="">
+            <fieldset autocomplete="on">
+                <legend>Sign in</legend>
+                <label for="firstname">firstname: </label>
+                <input type="text" id="firstname" size="50" required autofocus> <br><br>
+
+                <label for="lastname">lastname: </label>
+                <input type="text" id="lastname" size="50" required> <br><br>
+
+                <label for="profession">profession: </label>
+                <input type="text" id="profession" value="student" readonly> <br><br>
+
+                <label for="age">age</label>
+                <input type="number" min="14" max="80"><br><br>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Ex: limatheodore09@gmail.com"> <br><br>
+
+                <label for="passeword">passeword</label>
+                <input type="password" name="passeword" id="passeword" maxlength="5" required> <br><br><br>
+
+                <input type="submit" value="Submit">
+            </fieldset>
+        </form>
+    </section>
+</body>
+</html>
